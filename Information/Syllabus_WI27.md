@@ -14,16 +14,15 @@ You may be surprised about some of the topics in this course. You'll spend a lot
 | Role | Name | Email |
 | :---- | :---- | :---- |
 | Instructor | Ashley Juavinett | [ajuavine@ucsd.edu](mailto:ajuavine@ucsd.edu) |
-| Teaching Assistant | TBD | TBD |
-| Reader | TBD | — |
-| Peer Learning Assistant (PLA) | TBD | — |
+| Teaching Assistant | Shamei Lu | shl148@ucsd.edu |
+| Reader | Natasha Du | n1du@ucsd.edu |
 | Staff Research Associate | Breonna Gonzalez | — |
 
 **Office hours:** *By appointment*
 
 **Lecture:** MWF 11:00–11:50 am in [COA](https://sheeptester.github.io/ucsd-classrooms/?term=2027-01-04T00.00&building=COA) 117
 
-**Lab:** Friday 12:30-4:20 pm in [York Hall](https://maps.app.goo.gl/LD31ZSMy6w4bNCSF6) 1310
+**Lab:** Wednesday 12:30-4:20 pm in [York Hall](https://maps.app.goo.gl/LD31ZSMy6w4bNCSF6) 1310
 
 ### Course learning objectives
 
@@ -114,51 +113,51 @@ Please note this is tentative. Please rely on Canvas for assignment due dates.
 | **Week 1** |  |  |  |
 | Jan 4 | Lecture | An introduction to BIPN 145 & nervous systems | Take the incoming survey (link on Canvas) |
 | Jan 6 | Lecture | Modeling neural activity |  |
+|  | Lab | Group formation & [lab orientation](https://bipn145.github.io/LabManual/LabOrientation.html) | Take the [online safety test](https://biolabclass-safetyquiz.ucsd.edu/). |
 | Jan 8 | Lecture | [Neuromembrane activity](https://bipn145.github.io/LabManual/Neuromembrane.html) (**MANDATORY**) |  |
-|  | Lab | Group formation & scavenger hunt | Take the [online safety test](https://biolabclass-safetyquiz.ucsd.edu/). |
 | **Week 2** |  |  |  |
 | Jan 11 | Lecture | Recording from the nervous system |  |
 | Jan 13 | Lecture | The action potential | **READ** Hodgkin & Huxley (1939) |
-| Jan 15 | Lecture | Earthworm nervous systems | **DUE** Neuromembrane Quiz & Earthworm Pre-Lab Quiz |
 |  | Lab | String Lab & RC Circuits | **WATCH/READ** [Exporting data from LabChart](https://bipn145.github.io/LabChart/ExportingLabChart.html) |
+| Jan 15 | Lecture | Earthworm nervous systems | **DUE** Neuromembrane Quiz & Earthworm Pre-Lab Quiz |
 | **Week 3** |  |  |  |
 | Jan 18 | *No lecture* | *Martin Luther King, Jr. Day* |  |
 | Jan 20 | Lecture | Writing lab reports | **DUE** String Lab & RC Circuit Quiz |
-| Jan 22 | Lecture | The speed of the nervous system |  |
 |  | Lab | Earthworm Experiments |  |
+| Jan 22 | Lecture | The speed of the nervous system |  |
 | **Week 4** |  |  |  |
 | Jan 25 | Lecture | Earthworm Data Analysis (**MANDATORY**) |  |
 | Jan 27 | Lecture | Intracellular & patch clamp recording |  |
-| Jan 29 ([drop deadline](https://blink.ucsd.edu/instructors/courses/enrollment/calendars/index.html)) | Lecture | Leech Physiology & Cell Types | **DUE** Leech Pre-Lab Quiz |
 |  | Lab | Intracellular Equipment |  |
+| Jan 29 ([drop deadline](https://blink.ucsd.edu/instructors/courses/enrollment/calendars/index.html)) | Lecture | Leech Physiology & Cell Types | **DUE** Leech Pre-Lab Quiz |
 | **Week 5** |  |  |  |
 | Feb 1 | Lecture | Leech Paper Discussion (**MANDATORY**) | **DUE** Earthworm Lab Report |
-| Feb 3 | Lecture | How is science funded? & Introduction to final projects |  |
-| Feb 5 | Lecture | **Review for the exam** |  |
+| Feb 3 | Lecture | **Review for the exam** |  |
 |  | Lab | Leech Experiments |  |
+| Feb 5 | Lecture | **Exam \#1** |  |
 | **Week 6** |  |  |  |
-| Feb 8 | Lecture | **Exam \#1** |  |
+| Feb 8 | Lecture | How is science funded? & Introduction to final projects |  |
 | Feb 10 | Lecture | Ethology & behavior |  |
-| Feb 12 ([deadline to drop w/ "W"](https://blink.ucsd.edu/instructors/courses/enrollment/calendars/index.html)) | Lecture | Drosophila Behavior (**MANDATORY**) | **READ** your [Drosophila behavior handout](https://drive.google.com/drive/folders/1xpdF4kuvf3vWaiafQ82TdmQTqWK_qqoE?usp=drive_link) |
 |  | Lab | Leech Experiments (*Continued*) |  |
+| Feb 12 ([deadline to drop w/ "W"](https://blink.ucsd.edu/instructors/courses/enrollment/calendars/index.html)) | Lecture | Leech Data Analysis (**MANDATORY**) |  |
 | **Week 7** |  |  |  |
 | Feb 15 | *No lecture* | *Presidents' Day* | **Submit** Final Project Equipment & Needs \[[Spreadsheet](https://docs.google.com/spreadsheets/d/14kze5zsIq6UysFW7IlHqHWGzS2Hxy9YtRlLK-9Qoq3s/edit?usp=sharing)] |
-| Feb 17 | Lecture | Leech Data Analysis (**MANDATORY**) | **DUE Sunday, Feb 14 @ 11:59 pm**: Project proposals |
-| Feb 19 | Lecture | Drosophila Optogenetics |  |
+| Feb 17 | Lecture | Drosophila Behavior (**MANDATORY**) | **DUE Sunday, Feb 14 @ 11:59 pm**: Project proposals; **READ** your [Drosophila behavior handout](https://drive.google.com/drive/folders/1xpdF4kuvf3vWaiafQ82TdmQTqWK_qqoE?usp=drive_link) |
 |  | Lab | [Drosophila Behavior & Optogenetics](https://bipn145.github.io/LabManual/Drosophila_new/Introduction.html) |  |
+| Feb 19 | Lecture | Drosophila Optogenetics |  |
 | **Week 8** |  |  |  |
 | Feb 22 | Lecture | Electroencephalography (EEG) |  |
 | Feb 24 | Lecture | Mapping neural circuits & 21st century neuroscience techniques |  |
-| Feb 26 | Lecture | Drosophila Presentations | **DUE Thursday @ 11:59 pm:** Drosophila Presentation slides |
 |  | Lab | [Measuring alpha waves using EEG](https://bipn145.github.io/LabManual/EEG.html) |  |
+| Feb 26 | Lecture | Drosophila Presentations | **DUE Thursday @ 11:59 pm:** Drosophila Presentation slides |
 | **Week 9** |  |  |  |
 | Mar 1 | Lecture | EEG Data Analysis (**MANDATORY**) |  |
 | Mar 3 | Lecture | Final project planning | **DUE** EEG Quiz & Results |
-| Mar 5 | Lecture | Allen Institute data activity (**MANDATORY**) |  |
 |  | Lab | Work on final projects |  |
+| Mar 5 | Lecture | Allen Institute data activity (**MANDATORY**) |  |
 | **Week 10** |  |  |  |
 | Mar 8 | Lecture | **Review for Exam \#2** |  |
 | Mar 10 | Lecture | **Exam \#2** |  |
-| Mar 12 | Lecture | Careers in neuroscience |  |
 |  | Lab | Work on final projects |  |
+| Mar 12 | Lecture | Careers in neuroscience |  |
 | TBD |  | **Final exam period (Mar 13–20)** | Final Projects Symposium (date & time TBD) |
