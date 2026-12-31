@@ -114,22 +114,22 @@ Please note this is tentative. Please rely on Canvas for assignment due dates.
 | Jan 4 | Lecture | An introduction to BIPN 145 & nervous systems | Take the incoming survey (link on Canvas) |
 | Jan 6 | Lecture | Modeling neural activity |  |
 |  | Lab | Group formation & [lab orientation](https://bipn145.github.io/LabManual/LabOrientation.html) | Take the [online safety test](https://biolabclass-safetyquiz.ucsd.edu/). |
-| Jan 8 | Lecture | [Neuromembrane activity](https://bipn145.github.io/LabManual/Neuromembrane.html) (**MANDATORY**) |  |
+| Jan 8 | Lecture | [Neuromembrane activity](https://bipn145.github.io/LabManual/Neuromembrane.html) (**MANDATORY**) | **DUE** Scavenger Hunt & Neuromembrane Quizzes |
 | **Week 2** |  |  |  |
 | Jan 11 | Lecture | Recording from the nervous system |  |
 | Jan 13 | Lecture | The action potential | **READ** Hodgkin & Huxley (1939) |
-|  | Lab | String Lab & RC Circuits | **WATCH/READ** [Exporting data from LabChart](https://bipn145.github.io/LabChart/ExportingLabChart.html) |
-| Jan 15 | Lecture | Earthworm nervous systems | **DUE** Neuromembrane Quiz & Earthworm Pre-Lab Quiz |
+|  | Lab | String Lab & RC Circuits | **WATCH/READ** [Exporting data from LabChart](https://bipn145.github.io/LabChart/ExportingLabChart.html); **DUE** Earthworm Pre-Lab Quiz |
+| Jan 15 | Lecture | Earthworm nervous systems | **DUE** String Lab & RC Circuits |
 | **Week 3** |  |  |  |
 | Jan 18 | *No lecture* | *Martin Luther King, Jr. Day* |  |
-| Jan 20 | Lecture | Writing lab reports | **DUE** String Lab & RC Circuit Quiz |
+| Jan 20 | Lecture | Writing lab reports |  |
 |  | Lab | Earthworm Experiments |  |
 | Jan 22 | Lecture | The speed of the nervous system |  |
 | **Week 4** |  |  |  |
 | Jan 25 | Lecture | Earthworm Data Analysis (**MANDATORY**) |  |
 | Jan 27 | Lecture | Intracellular & patch clamp recording |  |
-|  | Lab | Intracellular Equipment |  |
-| Jan 29 ([drop deadline](https://blink.ucsd.edu/instructors/courses/enrollment/calendars/index.html)) | Lecture | Leech Physiology & Cell Types | **DUE** Leech Pre-Lab Quiz |
+|  | Lab | Intracellular Equipment | **DUE** Leech Pre-Lab Quiz |
+| Jan 29 ([drop deadline](https://blink.ucsd.edu/instructors/courses/enrollment/calendars/index.html)) | Lecture | Leech Physiology & Cell Types |  |
 | **Week 5** |  |  |  |
 | Feb 1 | Lecture | Leech Paper Discussion (**MANDATORY**) | **DUE** Earthworm Lab Report |
 | Feb 3 | Lecture | **Review for the exam** |  |
