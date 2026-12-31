@@ -539,9 +539,11 @@
 <span class="c1">#filename = ...</span>
 <span class="c1">#data = pd.read_csv(filename)</span>
 
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
 <span class="c1"># Option 2: Import your data as two lists and generate a dataframe from it</span>
 <span class="n">data_1</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">5</span><span class="p">]</span>
-<span class="n">data_2</span> <span class="o">=</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">6</span><span class="p">,</span><span class="mi">7</span><span class="p">,</span><span class="mi">8</span><span class="p">,</span><span class="mi">3</span><span class="p">]</span>
+<span class="n">data_2</span> <span class="o">=</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">,</span><span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span><span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span><span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">]</span>
 <span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="p">{</span><span class="s1">'Condition_1'</span><span class="p">:</span><span class="n">data_1</span><span class="p">,</span><span class="s1">'Condition_2'</span><span class="p">:</span><span class="n">data_2</span><span class="p">})</span>
 
 <span class="c1"># Show the data</span>
@@ -576,47 +578,47 @@
     <tr>
       <th>0</th>
       <td>1</td>
-      <td>3</td>
+      <td>3.0</td>
     </tr>
     <tr>
       <th>1</th>
       <td>3</td>
-      <td>4</td>
+      <td>4.0</td>
     </tr>
     <tr>
       <th>2</th>
       <td>3</td>
-      <td>5</td>
+      <td>5.0</td>
     </tr>
     <tr>
       <th>3</th>
       <td>2</td>
-      <td>3</td>
+      <td>NaN</td>
     </tr>
     <tr>
       <th>4</th>
       <td>1</td>
-      <td>2</td>
+      <td>NaN</td>
     </tr>
     <tr>
       <th>5</th>
       <td>2</td>
-      <td>6</td>
+      <td>NaN</td>
     </tr>
     <tr>
       <th>6</th>
       <td>4</td>
-      <td>7</td>
+      <td>3.0</td>
     </tr>
     <tr>
       <th>7</th>
       <td>2</td>
-      <td>8</td>
+      <td>4.0</td>
     </tr>
     <tr>
       <th>8</th>
       <td>5</td>
-      <td>3</td>
+      <td>5.0</td>
     </tr>
   </tbody>
 </table>
@@ -662,19 +664,7 @@
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
-<span class="ne">NameError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
-<span class="o">&lt;</span><span class="n">ipython</span><span class="o">-</span><span class="nb">input</span><span class="o">-</span><span class="mi">1</span><span class="o">-</span><span class="mf">8e5</span><span class="n">ecd360032</span><span class="o">&gt;</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
-<span class="g g-Whitespace">      </span><span class="mi">9</span> 
-<span class="g g-Whitespace">     </span><span class="mi">10</span> <span class="c1"># plot the mean line</span>
-<span class="ne">---&gt; </span><span class="mi">11</span> <span class="n">sns</span><span class="o">.</span><span class="n">boxplot</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">data</span><span class="p">,</span> <span class="n">showmeans</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span><span class="n">meanline</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
-<span class="g g-Whitespace">     </span><span class="mi">12</span>             <span class="n">meanprops</span><span class="o">=</span><span class="p">{</span><span class="s1">'color'</span><span class="p">:</span> <span class="s1">'gray'</span><span class="p">,</span> <span class="s1">'ls'</span><span class="p">:</span> <span class="s1">'--'</span><span class="p">,</span> <span class="s1">'lw'</span><span class="p">:</span> <span class="mi">2</span><span class="p">},</span>
-<span class="g g-Whitespace">     </span><span class="mi">13</span>             <span class="n">medianprops</span><span class="o">=</span><span class="p">{</span><span class="s1">'visible'</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span><span class="s1">'color'</span><span class="p">:</span> <span class="s1">'black'</span><span class="p">,</span> <span class="s1">'ls'</span><span class="p">:</span> <span class="s1">'-'</span><span class="p">,</span> <span class="s1">'lw'</span><span class="p">:</span> <span class="mi">2</span><span class="p">},</span>
-
-<span class="ne">NameError</span>: name 'data' is not defined
-</pre></div>
-</div>
-<a class="reference internal image-reference" href="../_images/4e3beb71a00d4e1800e006036079595db075dfd0f6004e06b76da96fe52a2cb8.png"><img alt="../_images/4e3beb71a00d4e1800e006036079595db075dfd0f6004e06b76da96fe52a2cb8.png" src="../_images/4e3beb71a00d4e1800e006036079595db075dfd0f6004e06b76da96fe52a2cb8.png" style="width: 268px; height: 252px;" />
+<a class="reference internal image-reference" href="../_images/614cb954c7e01b747550ac652b6ccd9bb9858c9cba22a6c7a236e15ec9cad433.png"><img alt="../_images/614cb954c7e01b747550ac652b6ccd9bb9858c9cba22a6c7a236e15ec9cad433.png" src="../_images/614cb954c7e01b747550ac652b6ccd9bb9858c9cba22a6c7a236e15ec9cad433.png" style="width: 381px; height: 352px;" />
 </a>
 </div>
 </div>
